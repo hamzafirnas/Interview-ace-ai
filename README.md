@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# InterviewAce AI
 
-# Run and deploy your AI Studio app
+## Live Application
+[Click here to open InterviewAce AI](https://interviewace-ai-2.ai.studio)
 
-This contains everything you need to run your app locally.
+## Overview & Problem Statement
+* **Target Audience:** Students and job seekers practicing for interviews.
+* **Problem:** Practice interviews are hard to do alone, and it's tough to get real feedback on your answers.
+* **Solution:** InterviewAce AI acts as a personal interview coach that asks role-specific questions and gives detailed feedback on your answers.
 
-View your app in AI Studio: https://ai.studio/apps/01f17cd2-eae1-4540-aa3c-50ef8ab2254c
+## Core Features
+* **Role-Tailored Questions:** Generates interview questions based on the job type.
+* **Interactive Interview:** Asks one question at a time in real-time.
+* **Feedback Report:** Gives scores, highlights strengths, and suggests improvements.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## AI Integration & Prompt
+* **AI Model:** Google Gemini API
+* **Instructions / System Prompt:**
+```text
+You are an expert interviewer. Conduct a realistic mock interview by asking candidate questions one by one. Analyze each response, give constructive feedback, and award a score out of 10.
